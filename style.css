@@ -9,8 +9,7 @@ body{
 }
 
 :root{  
-  line-height: 150%;
-  
+  line-height: 150%; 
 }
 
 #page{
@@ -111,3 +110,16 @@ li.orcamento{
   color: #E95E10;
 }
 
+footer{
+  color: #333333;
+  margin-top: 50px;
+  text-align: center;
+  padding-bottom: 48px;
+  font-weight: bold;
+  justify-content: center;
+  vertical-align: middle;
+}
+
+footer img {
+  height: 20px;
+}
